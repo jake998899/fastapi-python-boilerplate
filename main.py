@@ -9,6 +9,12 @@ app = FastAPI(
 )
 
 
+@app.get('/api/healthy')
+def get_health():
+    return {
+        'healthy'
+    }
+
 @app.get("/api/data")
 def get_sample_data():
     return {
