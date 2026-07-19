@@ -12,7 +12,7 @@ app = FastAPI(
 @app.get('/api/healthy')
 def get_health():
     return {
-        'healthy'
+        'healthy my nigga'
     }
 
 @app.get("/api/data")
